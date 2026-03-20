@@ -1,0 +1,8 @@
+#!/bin/sh
+
+# Run tests first
+# sh .husky/pre-commit-test.sh
+
+# If tests pass, run lint-staged
+echo "🔍 Running lint-staged..."
+npx lint-staged
